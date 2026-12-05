@@ -1,59 +1,59 @@
 {
-  "generated": "2026-12-03T20:44:57.117Z",
+  "generated": "2026-12-05T02:39:00.302Z",
   "days": 90,
   "commits": {
-    "total": 651,
+    "total": 628,
     "counts": {
-      "solo": 103,
+      "solo": 81,
       "paired": 2,
-      "delegated": 418,
-      "ci": 128
+      "delegated": 419,
+      "ci": 126
     }
   },
   "lines": {
-    "added": 82286,
-    "removed": 5105,
+    "added": 81065,
+    "removed": 4917,
     "coverage_pct": 100,
     "counts": {
-      "solo": 41833,
+      "solo": 41329,
       "paired": 39,
-      "delegated": 45513,
-      "ci": 6
+      "delegated": 44610,
+      "ci": 4
     }
   },
   "pull_requests": {
-    "total": 238,
+    "total": 221,
     "counts": {
-      "solo": 30,
+      "solo": 18,
       "paired": 0,
-      "delegated": 166,
-      "ci": 42
+      "delegated": 162,
+      "ci": 41
     }
   },
   "issues": {
-    "total": 143,
+    "total": 141,
     "counts": {
-      "solo": 36,
+      "solo": 35,
       "paired": 0,
-      "delegated": 107,
+      "delegated": 106,
       "ci": 0
     }
   },
   "reviews": {
-    "total": 500,
+    "total": 479,
     "counts": {
       "solo": 6,
       "paired": 0,
-      "delegated": 494,
+      "delegated": 473,
       "ci": 0
     }
   },
   "discussion": {
-    "total": 1706,
+    "total": 1636,
     "counts": {
-      "solo": 288,
+      "solo": 263,
       "paired": 0,
-      "delegated": 1327,
+      "delegated": 1282,
       "ci": 91
     }
   },
